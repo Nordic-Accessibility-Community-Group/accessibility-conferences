@@ -2131,6 +2131,26 @@ conferences:
     sequence: 0
     last_verified: "2026-10-08"
 
+  - id: t12t-meetup-gothenburg-2026
+    name: t12t meetup in Gothenburg
+    start_date: "2026-11-25"
+    end_date: "2026-11-25"
+    start_time: "17:30"
+    end_time: "20:00"
+    time_zone: Europe/Stockholm
+    location: Nexer, Gothenburg, Sweden
+    country_code: "SE"
+    attendance:
+      onsite: true
+      online: false
+    language: English
+    organizer: t12t and Nexer
+    url: https://www.meetup.com/t12t-stockholm/events/316959689/
+    description: An evening meetup with lightning talks about digital inclusion, the costs of inaccessible design, and accessibility enforcement in Sweden.
+    status: confirmed
+    sequence: 0
+    last_verified: "2026-12-15"
+
   - id: sight-tech-global-2026
     name: Sight Tech Global 2026
     start_date: "2026-12-08"
@@ -2240,6 +2260,22 @@ conferences:
     status: confirmed
     sequence: 0
     last_verified: "2026-09-12"
+
+  - id: naidex-2027
+    name: Naidex 2027
+    start_date: "2027-03-23"
+    end_date: "2027-03-24"
+    location: NEC Birmingham, Birmingham, United Kingdom
+    country_code: "GB"
+    attendance:
+      onsite: true
+      online: false
+    language: English
+    url: https://www.naidex.co.uk/
+    description: An exhibition and event about disability, accessibility, and independent living, with talks, assistive technology, and practical demonstrations.
+    status: confirmed
+    sequence: 0
+    last_verified: "2026-12-15"
 
   - id: smart-accessibility-2027
     name: SMART ACCESSIBILITY 2027
