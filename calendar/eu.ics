@@ -1645,6 +1645,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:t12t-meetup-gothenburg-2026@nordic-accessibility-community-group.github
+ .io
+DTSTAMP:20261215T000000Z
+LAST-MODIFIED:20261215T000000Z
+SEQUENCE:0
+DTSTART:20261125T163000Z
+DTEND:20261125T190000Z
+SUMMARY:t12t meetup in Gothenburg
+DESCRIPTION:An evening meetup with lightning talks about digital inclusion\
+ , the costs of inaccessible design\, and accessibility enforcement in Swed
+ en.\nAttendance: In person\nOrganizer: t12t and Nexer\nLanguage: English
+LOCATION:Nexer\, Gothenburg\, Sweden
+URL:https://www.meetup.com/t12t-stockholm/events/316959689/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:zero-project-conference-2027@nordic-accessibility-community-group.githu
  b.io
 DTSTAMP:20260912T000000Z

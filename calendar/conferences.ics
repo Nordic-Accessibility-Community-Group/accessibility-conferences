@@ -2099,6 +2099,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:t12t-meetup-gothenburg-2026@nordic-accessibility-community-group.github
+ .io
+DTSTAMP:20261215T000000Z
+LAST-MODIFIED:20261215T000000Z
+SEQUENCE:0
+DTSTART:20261125T163000Z
+DTEND:20261125T190000Z
+SUMMARY:t12t meetup in Gothenburg
+DESCRIPTION:An evening meetup with lightning talks about digital inclusion\
+ , the costs of inaccessible design\, and accessibility enforcement in Swed
+ en.\nAttendance: In person\nOrganizer: t12t and Nexer\nLanguage: English
+LOCATION:Nexer\, Gothenburg\, Sweden
+URL:https://www.meetup.com/t12t-stockholm/events/316959689/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sight-tech-global-2026@nordic-accessibility-community-group.github.io
 DTSTAMP:20261008T000000Z
 LAST-MODIFIED:20261008T000000Z
@@ -2231,6 +2248,22 @@ DESCRIPTION:A conference about assistive technology\, accessibility researc
   on Disabilities
 LOCATION:Anaheim Marriott\, Anaheim\, California\, United States
 URL:https://conference.csun.at/event/2027/summary
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naidex-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20261215T000000Z
+LAST-MODIFIED:20261215T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
+SUMMARY:Naidex 2027
+DESCRIPTION:An exhibition and event about disability\, accessibility\, and
+  independent living\, with talks\, assistive technology\, and practical de
+ monstrations.\nAttendance: In person\nLanguage: English
+LOCATION:NEC Birmingham\, Birmingham\, United Kingdom
+URL:https://www.naidex.co.uk/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
