@@ -2170,7 +2170,7 @@ conferences:
     name: Abilities International Accessibility Conference Los Angeles 2027
     start_date: "2027-01-14"
     end_date: "2027-01-15"
-    location: Long Beach, California, United States
+    location: Long Beach Convention Center, Long Beach, California, United States
     country_code: "US"
     attendance:
       onsite: true
@@ -2179,8 +2179,8 @@ conferences:
     url: https://www.abilitiesconference.com/
     description: A professional conference about complex rehabilitation technology, assistive technology and adaptive living, co-located with Abilities Expo.
     status: confirmed
-    sequence: 1
-    last_verified: "2026-10-08"
+    sequence: 2
+    last_verified: "2027-01-01"
 
   - id: apa-national-conference-2027
     name: APA National Conference 2027
@@ -2218,17 +2218,17 @@ conferences:
     name: Zero Project Conference 2027
     start_date: "2027-02-10"
     end_date: "2027-02-12"
-    location: United Nations Office at Vienna, Austria
+    location: United Nations Office at Vienna, Austria and online
     country_code: "AT"
     attendance:
       onsite: true
-      online: false
+      online: true
     organizer: Zero Project
-    url: https://zeroproject.org/conferences/zero-project-conferences
+    url: https://zerocon27.zeroproject.org/components/74699/info
     description: A global disability inclusion conference focused on independent living, political participation and assistive technology.
     status: confirmed
-    sequence: 0
-    last_verified: "2026-09-12"
+    sequence: 1
+    last_verified: "2027-01-01"
 
   - id: axe-con-2027
     name: axe-con 2027
@@ -2297,7 +2297,7 @@ conferences:
     name: RESNA 2027 at Abilities International
     start_date: "2027-04-29"
     end_date: "2027-04-30"
-    location: New Jersey Convention Center, Edison, New Jersey, United States
+    location: Sheraton Edison, Edison, New Jersey, United States
     country_code: "US"
     attendance:
       onsite: true
@@ -2306,8 +2306,8 @@ conferences:
     url: https://www.resna.org/Events/RESNA-2027-Conference
     description: A conference about assistive technology, mobility, rehabilitation engineering, research and clinical practice.
     status: confirmed
-    sequence: 0
-    last_verified: "2026-09-12"
+    sequence: 1
+    last_verified: "2027-01-01"
 
   - id: eacd-2027
     name: EACD 2027
@@ -2444,14 +2444,19 @@ conferences:
 
   - id: assets-2027
     name: ACM SIGACCESS ASSETS 2027
-    year: 2027
-    expected_timing: Usually held in October
+    start_date: "2027-10-24"
+    end_date: "2027-10-27"
+    location: Tokyo, Japan and online
+    country_code: "JP"
+    attendance:
+      onsite: true
+      online: true
     organizer: ACM SIGACCESS
-    url: https://www.sigaccess.org/assets/
-    description: The annual ACM SIGACCESS conference on computers and accessibility. Official 2027 dates have not yet been announced.
-    status: tentative
-    sequence: 0
-    last_verified: "2026-09-12"
+    url: https://assets27.sigaccess.org/
+    description: The 29th ACM SIGACCESS conference on research into computing and accessibility for people with disabilities and older adults.
+    status: confirmed
+    sequence: 1
+    last_verified: "2027-01-01"
 
   - id: gather-2027
     name: Gather 2027
@@ -2466,36 +2471,50 @@ conferences:
 
   - id: inclusive-design-24-2027
     name: Inclusive Design 24 2027
-    year: 2027
-    expected_timing: Usually held in September
+    start_date: "2027-09-23"
+    end_date: "2027-09-23"
+    location: Online
+    attendance:
+      onsite: false
+      online: true
     organizer: The Paciello Group
-    url: https://inclusivedesign24.org/2026/
-    description: An established annual online conference about inclusive design and digital accessibility. Official 2027 dates have not yet been announced.
-    status: tentative
-    sequence: 0
-    last_verified: "2026-09-12"
+    url: https://inclusivedesign24.org/2027/
+    description: A free 24-hour online event about inclusive design and accessibility, with live sessions on YouTube.
+    status: confirmed
+    sequence: 1
+    last_verified: "2027-01-01"
 
   - id: john-slatin-accessu-2027
     name: John Slatin AccessU 2027
-    year: 2027
-    expected_timing: Usually held in May
+    start_date: "2027-05-11"
+    end_date: "2027-05-14"
+    location: St. Edward’s University, Austin, Texas, United States and online
+    country_code: "US"
+    attendance:
+      onsite: true
+      online: true
     organizer: Knowbility
-    url: https://knowbility.org/programs/john-slatin-accessu-2026
-    description: An established annual training conference about accessible digital design. Official 2027 dates have not yet been announced.
-    status: tentative
-    sequence: 0
-    last_verified: "2026-09-12"
+    url: https://knowbility.org/programs/john-slatin-accessu-2027
+    description: Hands-on training in accessible digital design, with pre-conference workshops on 11 May. Knowbility plans to stream selected sessions live.
+    status: confirmed
+    sequence: 1
+    last_verified: "2027-01-01"
 
   - id: m-enabling-summit-2027
     name: M-Enabling Summit 2027
-    year: 2027
-    expected_timing: Usually held in October
+    start_date: "2027-09-26"
+    end_date: "2027-09-29"
+    location: Hilton Baltimore Inner Harbor, Baltimore, Maryland, United States
+    country_code: "US"
+    attendance:
+      onsite: true
+      online: false
     organizer: G3ict
-    url: https://g3ict.org/what-we-do/m-enabling-summit
-    description: An established annual conference and showcase about accessible and assistive technologies. Official 2027 dates have not yet been announced.
-    status: tentative
-    sequence: 0
-    last_verified: "2026-09-12"
+    url: https://www.m-enabling.com/
+    description: An annual conference and showcase on digital accessibility, inclusive technology and policy.
+    status: confirmed
+    sequence: 1
+    last_verified: "2027-01-01"
 
   - id: techshare-pro-2027
     name: TechShare Pro 2027
@@ -2507,3 +2526,426 @@ conferences:
     status: tentative
     sequence: 0
     last_verified: "2026-09-12"
+
+  - id: spevi-2027
+    name: SPEVI Conference 2027
+    start_date: "2027-01-18"
+    end_date: "2027-01-20"
+    location: Peter Cosgrove Centre, North Sydney, Australia and online
+    country_code: "AU"
+    attendance:
+      onsite: true
+      online: true
+    organizer: South Pacific Educators in Vision Impairment
+    url: https://www.speviconference.net/registration/
+    description: A conference on education for learners with vision impairment, covering braille literacy, access technologies and teaching practice.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: digital-inclusive-tech-india-2027
+    name: Digital Inclusive Tech India Conference 2027
+    start_date: "2027-01-23"
+    end_date: "2027-01-23"
+    start_time: "08:30"
+    end_time: "17:30"
+    time_zone: Asia/Kolkata
+    location: Lemon Tree Hotel, Chinchwad, Pune, India
+    country_code: "IN"
+    attendance:
+      onsite: true
+      online: false
+    organizer: Sugamya Digital Solutions and Srujan Inclusive Tech
+    url: https://iaapchapters.org/india/events/digital-inclusive-tech-india-conference-2027/
+    description: A conference on accessible digital services, inclusive design and employment opportunities for people with disabilities.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: accessibility-club-meetup-16-2027
+    name: "Accessibility Club Meetup #16"
+    start_date: "2027-01-27"
+    end_date: "2027-01-27"
+    start_time: "18:30"
+    end_time: "21:00"
+    time_zone: Europe/Berlin
+    location: slashwhy, Hamburg, Germany
+    country_code: "DE"
+    attendance:
+      onsite: true
+      online: false
+    organizer: Accessibility Club
+    url: https://accessibility.club/event/accessibility-club-meetup-16
+    description: A community meetup for web workers and designers to share experiences with digital accessibility and assistive technology.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: atap-at3-leadership-symposium-2027
+    name: ATAP and AT3 Leadership Symposium 2027
+    start_date: "2027-02-22"
+    end_date: "2027-02-24"
+    location: Capital Hilton, Washington, DC, United States
+    country_code: "US"
+    attendance:
+      onsite: true
+      online: false
+    organizer: ATAP and AT3 Center
+    url: https://at3center.net/zh/leadership-symposium-events/
+    description: A symposium for US Assistive Technology Act programme directors and staff to exchange practices and discuss programme delivery.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: hint-2027
+    name: HINT 2027
+    start_date: "2027-02-25"
+    end_date: "2027-02-25"
+    location: EACH, University of São Paulo, São Paulo, Brazil and online
+    country_code: "BR"
+    attendance:
+      onsite: true
+      online: true
+    organizer: CIATec
+    url: https://hint.ciatec.org/
+    description: The International Congress of Human-Centred Inclusive New Technologies explores inclusive education, health and interactive technologies. Talks and panels are streamed live.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: open-source-assistive-technology-hackathon-2027
+    name: Open Source Assistive Technology Hackathon 2027
+    start_date: "2027-03-06"
+    end_date: "2027-03-07"
+    start_time: "08:30"
+    end_time: "17:00"
+    time_zone: America/Los_Angeles
+    location: Braille Institute Anaheim, Anaheim, California, United States
+    country_code: "US"
+    attendance:
+      onsite: true
+      online: false
+    organizer: GitHub
+    url: https://events.humanitix.com/open-source-assistive-technology-hackathon-2027
+    description: A two-day hackathon for contributors to open source assistive technology projects.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: assistive-technology-conference-of-new-england-2027
+    name: Assistive Technology Conference of New England 2027
+    start_date: "2027-03-19"
+    end_date: "2027-03-19"
+    location: Crowne Plaza Hotel, Warwick, Rhode Island, United States
+    country_code: "US"
+    attendance:
+      onsite: true
+      online: false
+    organizer: TechACCESS of Rhode Island
+    url: https://www.techaccess-ri.org/assistive-technology-conference-of-new-england/
+    description: Workshops and exhibits on assistive technologies for people with disabilities, including augmentative and alternative communication.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: ispo-world-congress-2027
+    name: ISPO World Congress 2027
+    start_date: "2027-03-22"
+    end_date: "2027-03-25"
+    location: Bangkok, Thailand
+    country_code: "TH"
+    attendance:
+      onsite: true
+      online: false
+    organizer: ISPO International and ISPO Thailand
+    url: https://www.ispo-congress.com/en/
+    description: The 21st ISPO World Congress explores equitable access to assistive technology, prosthetics, orthotics and mobility services.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: cwuaat-2027
+    name: Cambridge Workshop on Universal Access and Assistive Technology 2027
+    start_date: "2027-04-07"
+    end_date: "2027-04-09"
+    location: St Catharine’s College, Cambridge, United Kingdom
+    country_code: "GB"
+    attendance:
+      onsite: true
+      online: false
+    organizer: University of Cambridge
+    url: https://onlinesales.admin.cam.ac.uk/conferences-and-events/department-of-engineering/cwuaat/cwuaat-cambridge-workshop-on-universal-access-and-assistive-technology-7-9-april-2027
+    description: An interdisciplinary research workshop on universal access, inclusive design and assistive technology.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: axes4-day-2027
+    name: axes4 Day 2027
+    start_date: "2027-04-08"
+    end_date: "2027-04-08"
+    start_time: "09:00"
+    end_time: "17:30"
+    time_zone: Europe/Berlin
+    location: Umweltforum Berlin, Berlin, Germany and online
+    country_code: "DE"
+    attendance:
+      onsite: true
+      online: true
+    organizer: axes4
+    url: https://www.axes4.com/en/resources-community/axes4-day/axes4-Day-27
+    description: A conference on document accessibility, including accessible PDFs, Word documents, presentations and the use of AI in document workflows.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: aset-2027
+    name: ASET 2027
+    start_date: "2027-04-29"
+    end_date: "2027-04-30"
+    location: Sheraton Fallsview Hotel, Niagara Falls, Ontario, Canada
+    country_code: "CA"
+    attendance:
+      onsite: true
+      online: false
+    organizer: ASET
+    url: https://site.aset-ontario.ca/attendee-registration
+    description: An Ontario conference on assistive technology and inclusive education, with a vendor showcase, networking and sessions for education professionals.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: atlife-2027
+    name: ATLife 2027
+    start_date: "2027-05-13"
+    end_date: "2027-05-16"
+    start_time: "10:00"
+    end_time: "17:00"
+    time_zone: Asia/Taipei
+    location: Taipei Nangang Exhibition Center, Hall 1, Taipei, Taiwan
+    country_code: "TW"
+    attendance:
+      onsite: true
+      online: false
+    organizer: Taiwan Assistive Technology and Long-Term Care Foundation and Chan Chao International
+    url: https://www.chanchao.com.tw/en/expoDetail.asp?id=ATLIFE2027
+    description: An exhibition of assistive devices and long-term care technologies. The exhibition closes at 17:00 on the final day.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: klaara-2027
+    name: KLAARA 2027
+    start_date: "2027-05-28"
+    end_date: "2027-05-30"
+    location: Bühler Campus, University of Hildesheim, Hildesheim, Germany
+    country_code: "DE"
+    attendance:
+      onsite: true
+      online: false
+    organizer: University of Hildesheim and PFH Private University of Applied Sciences Göttingen
+    url: https://klaara.info/de/
+    description: An international conference on easy language, accessible communication and research into how people understand information.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: ux-scotland-2027
+    name: UX Scotland 2027
+    start_date: "2027-06-09"
+    end_date: "2027-06-10"
+    location: John McIntyre Conference Centre, Edinburgh, United Kingdom
+    country_code: "GB"
+    attendance:
+      onsite: true
+      online: false
+    organizer: Software Acumen
+    url: https://uxscotland.net/programme-2027
+    description: The programme includes talks on using AI to address accessibility gaps and designing accessible AI for travel decisions.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: ikt-forum-2027
+    name: IKT-Forum 2027
+    start_date: "2027-06-29"
+    end_date: "2027-06-30"
+    location: Johannes Kepler University, Linz, Austria
+    country_code: "AT"
+    attendance:
+      onsite: true
+      online: false
+    organizer: IKT-Forum
+    url: https://www.iktforum.at/startseite
+    description: A conference on assistive technology, accessible websites and PDFs, augmentative communication and inclusive education.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: digital-collegium-accessibility-summit-2027
+    name: Digital Collegium Accessibility Summit 2027
+    start_date: "2027-07-27"
+    end_date: "2027-07-27"
+    location: Online
+    attendance:
+      onsite: false
+      online: true
+    organizer: Digital Collegium
+    url: https://events.digicol.org/a11ysummit27/
+    description: An online conference for higher education teams on inclusive design, accessible content and digital accessibility requirements.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: neuroplaces-2027
+    name: Neuroplaces 2027
+    start_date: "2027-09-21"
+    end_date: "2027-09-23"
+    location: Truman Brewery, Shoreditch, London, United Kingdom
+    country_code: "GB"
+    attendance:
+      onsite: true
+      online: false
+    organizer: Neuroplaces
+    url: https://www.neuro-places.com/post/a-new-home-for-neuroplaces-2027
+    description: An exhibition and conference on designing public spaces and workplaces for neurodivergent people.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: closing-the-gap-2027
+    name: Closing The Gap 2027
+    start_date: "2027-10-25"
+    end_date: "2027-10-27"
+    location: Mystic Lake Center, Prior Lake, Minnesota, United States
+    country_code: "US"
+    attendance:
+      onsite: true
+      online: false
+    organizer: Closing The Gap
+    url: https://www.closingthegap.com/conference/
+    description: An annual conference on assistive technology in special education, rehabilitation and daily life.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: australian-access-awards-2027
+    name: Australian Access Awards 2027
+    start_date: "2027-11-18"
+    end_date: "2027-11-18"
+    start_time: "17:30"
+    end_time: "21:30"
+    time_zone: Australia/Perth
+    location: Optus Stadium, Perth, Australia
+    country_code: "AU"
+    attendance:
+      onsite: true
+      online: false
+    organizer: Centre for Accessibility Australia
+    url: https://www.accessibility.org.au/event/2027-australian-access-awards/
+    description: A biennial awards ceremony recognising accessible websites, applications and other digital services in Australia.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: dagstuhl-accessible-human-ai-interaction-2027
+    name: Dagstuhl Seminar on Accessible Human-AI Interaction
+    start_date: "2027-11-28"
+    end_date: "2027-12-03"
+    location: Schloss Dagstuhl, Wadern, Germany
+    country_code: "DE"
+    attendance:
+      onsite: true
+      online: false
+    organizer: Schloss Dagstuhl
+    url: https://www.dagstuhl.de/seminars/seminar-calendar/seminar-details/27481
+    description: An invitation-only research seminar on accessible AI systems and the participation of disabled people in their design and evaluation.
+    status: confirmed
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: gaconf-awards-2026
+    name: GAConf Awards 2026
+    year: 2027
+    expected_timing: January 2027
+    organizer: IGDA Game Accessibility Special Interest Group
+    url: https://www.gaconf.com/
+    description: The awards recognise accessibility in games and game development. The organisers plan to announce the winners online in January 2027. The exact date is pending.
+    status: tentative
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: gaconf-europe-2027
+    name: GAConf Europe 2027
+    year: 2027
+    expected_timing: Usually held in April
+    organizer: IGDA Game Accessibility Special Interest Group
+    url: https://www.gaconf.com/archive/
+    description: A European conference on accessibility in games, bringing together developers and disabled players. Official dates have not yet been announced.
+    status: tentative
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: inclusive-africa-conference-2027
+    name: Inclusive Africa Conference 2027
+    year: 2027
+    organizer: inABLE
+    url: https://inclusiveafrica.org/
+    description: A pan-African conference on digital accessibility, assistive technology and disability inclusion. Official dates have not yet been announced.
+    status: tentative
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: canadian-disability-tech-summit-2027
+    name: Canadian Disability Tech Summit 2027
+    year: 2027
+    organizer: Access to Success
+    url: https://accesstosuccess.ca/summit/
+    description: A Canadian conference on assistive technology and disability innovation. Official dates have not yet been announced.
+    status: tentative
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: gaconf-usa-2027
+    name: GAConf USA 2027
+    year: 2027
+    expected_timing: Usually held in September or October
+    organizer: IGDA Game Accessibility Special Interest Group
+    url: https://www.gaconf.com/archive/
+    description: A conference on game accessibility with talks, case studies and discussions for people who make and play games. Official dates have not yet been announced.
+    status: tentative
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: wordpress-accessibility-day-2027
+    name: WordPress Accessibility Day 2027
+    year: 2027
+    expected_timing: Usually held in October
+    organizer: WP Accessibility Day
+    url: https://wpaccessibility.day/news/
+    description: An annual 24-hour online conference on accessible WordPress websites, themes and plugins. Official dates have not yet been announced.
+    status: tentative
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: accessing-higher-ground-2027
+    name: Accessing Higher Ground 2027
+    year: 2027
+    expected_timing: Usually held in November
+    organizer: AHEAD, in collaboration with ATHEN
+    url: https://ahead.org/events-learning/future-events-cost-estimates
+    description: An annual conference on accessible media, web content and technology in higher education. AHEAD lists November 2027, but the weekday and end date in its planning guide conflict.
+    status: tentative
+    sequence: 0
+    last_verified: "2027-01-01"
+
+  - id: sight-tech-global-2027
+    name: Sight Tech Global 2027
+    year: 2027
+    expected_timing: Usually held in December
+    organizer: Vista Center for the Blind and Visually Impaired
+    url: https://sighttechglobal.com/
+    description: An annual conference on emerging technology for blind people and people with low vision. Official dates have not yet been announced.
+    status: tentative
+    sequence: 0
+    last_verified: "2027-01-01"

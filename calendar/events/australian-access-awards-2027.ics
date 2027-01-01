@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nordic Accessibility Community Group//Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Accessibility conferences and events
+X-WR-CALDESC:Accessibility\, assistive technology\, universal design and in
+ clusive design events worth tracking.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:australian-access-awards-2027@nordic-accessibility-community-group.gith
+ ub.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART:20271118T093000Z
+DTEND:20271118T133000Z
+SUMMARY:Australian Access Awards 2027
+DESCRIPTION:A biennial awards ceremony recognising accessible websites\, ap
+ plications and other digital services in Australia.\nAttendance: In person
+ \nOrganizer: Centre for Accessibility Australia
+LOCATION:Optus Stadium\, Perth\, Australia
+URL:https://www.accessibility.org.au/event/2027-australian-access-awards/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nordic Accessibility Community Group//Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Accessibility conferences and events
+X-WR-CALDESC:Accessibility\, assistive technology\, universal design and in
+ clusive design events worth tracking.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:john-slatin-accessu-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:John Slatin AccessU 2027
+DESCRIPTION:Hands-on training in accessible digital design\, with pre-confe
+ rence workshops on 11 May. Knowbility plans to stream selected sessions li
+ ve.\nAttendance: Hybrid\nOrganizer: Knowbility
+LOCATION:St. Edward’s University\, Austin\, Texas\, United States and onl
+ ine
+URL:https://knowbility.org/programs/john-slatin-accessu-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

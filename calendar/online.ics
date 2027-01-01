@@ -1574,6 +1574,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:spevi-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:SPEVI Conference 2027
+DESCRIPTION:A conference on education for learners with vision impairment\,
+  covering braille literacy\, access technologies and teaching practice.\nA
+ ttendance: Hybrid\nOrganizer: South Pacific Educators in Vision Impairment
+LOCATION:Peter Cosgrove Centre\, North Sydney\, Australia and online
+URL:https://www.speviconference.net/registration/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:atia-2027@nordic-accessibility-community-group.github.io
 DTSTAMP:20260912T000000Z
 LAST-MODIFIED:20260912T000000Z
@@ -1587,6 +1603,23 @@ DESCRIPTION:The Assistive Technology Industry Association conference for as
 LOCATION:Orlando World Center Marriott\, Orlando\, Florida\, United States
   and online
 URL:https://www.atia.org/call-for-presentations/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zero-project-conference-2027@nordic-accessibility-community-group.githu
+ b.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:Zero Project Conference 2027
+DESCRIPTION:A global disability inclusion conference focused on independent
+  living\, political participation and assistive technology.\nAttendance: H
+ ybrid\nOrganizer: Zero Project
+LOCATION:United Nations Office at Vienna\, Austria and online
+URL:https://zerocon27.zeroproject.org/components/74699/info
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1621,6 +1654,105 @@ DESCRIPTION:A free online conference about digital accessibility and access
  ibility testing.\nAttendance: Online\nOrganizer: Deque Systems
 LOCATION:Online
 URL:https://www.deque.com/axe-con/about/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hint-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:HINT 2027
+DESCRIPTION:The International Congress of Human-Centred Inclusive New Techn
+ ologies explores inclusive education\, health and interactive technologies
+ . Talks and panels are streamed live.\nAttendance: Hybrid\nOrganizer: CIAT
+ ec
+LOCATION:EACH\, University of São Paulo\, São Paulo\, Brazil and online
+URL:https://hint.ciatec.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:axes4-day-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270408T070000Z
+DTEND:20270408T153000Z
+SUMMARY:axes4 Day 2027
+DESCRIPTION:A conference on document accessibility\, including accessible P
+ DFs\, Word documents\, presentations and the use of AI in document workflo
+ ws.\nAttendance: Hybrid\nOrganizer: axes4
+LOCATION:Umweltforum Berlin\, Berlin\, Germany and online
+URL:https://www.axes4.com/en/resources-community/axes4-day/axes4-Day-27
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:john-slatin-accessu-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:John Slatin AccessU 2027
+DESCRIPTION:Hands-on training in accessible digital design\, with pre-confe
+ rence workshops on 11 May. Knowbility plans to stream selected sessions li
+ ve.\nAttendance: Hybrid\nOrganizer: Knowbility
+LOCATION:St. Edward’s University\, Austin\, Texas\, United States and onl
+ ine
+URL:https://knowbility.org/programs/john-slatin-accessu-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-collegium-accessibility-summit-2027@nordic-accessibility-commun
+ ity-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Digital Collegium Accessibility Summit 2027
+DESCRIPTION:An online conference for higher education teams on inclusive de
+ sign\, accessible content and digital accessibility requirements.\nAttenda
+ nce: Online\nOrganizer: Digital Collegium
+LOCATION:Online
+URL:https://events.digicol.org/a11ysummit27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inclusive-design-24-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Inclusive Design 24 2027
+DESCRIPTION:A free 24-hour online event about inclusive design and accessib
+ ility\, with live sessions on YouTube.\nAttendance: Online\nOrganizer: The
+  Paciello Group
+LOCATION:Online
+URL:https://inclusivedesign24.org/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:assets-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271028
+SUMMARY:ACM SIGACCESS ASSETS 2027
+DESCRIPTION:The 29th ACM SIGACCESS conference on research into computing an
+ d accessibility for people with disabilities and older adults.\nAttendance
+ : Hybrid\nOrganizer: ACM SIGACCESS
+LOCATION:Tokyo\, Japan and online
+URL:https://assets27.sigaccess.org/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

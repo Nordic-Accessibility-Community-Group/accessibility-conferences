@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nordic Accessibility Community Group//Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Accessibility conferences and events
+X-WR-CALDESC:Accessibility\, assistive technology\, universal design and in
+ clusive design events worth tracking.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:axes4-day-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270408T070000Z
+DTEND:20270408T153000Z
+SUMMARY:axes4 Day 2027
+DESCRIPTION:A conference on document accessibility\, including accessible P
+ DFs\, Word documents\, presentations and the use of AI in document workflo
+ ws.\nAttendance: Hybrid\nOrganizer: axes4
+LOCATION:Umweltforum Berlin\, Berlin\, Germany and online
+URL:https://www.axes4.com/en/resources-community/axes4-day/axes4-Day-27
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

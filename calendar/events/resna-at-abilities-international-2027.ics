@@ -11,16 +11,16 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:resna-at-abilities-international-2027@nordic-accessibility-community-gr
  oup.github.io
-DTSTAMP:20260912T000000Z
-LAST-MODIFIED:20260912T000000Z
-SEQUENCE:0
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270501
 SUMMARY:RESNA 2027 at Abilities International
 DESCRIPTION:A conference about assistive technology\, mobility\, rehabilita
  tion engineering\, research and clinical practice.\nAttendance: In person\
  nOrganizer: RESNA and Abilities International
-LOCATION:New Jersey Convention Center\, Edison\, New Jersey\, United States
+LOCATION:Sheraton Edison\, Edison\, New Jersey\, United States
 URL:https://www.resna.org/Events/RESNA-2027-Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

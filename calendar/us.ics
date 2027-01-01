@@ -95,16 +95,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:abilities-international-accessibility-conference-los-angeles-2027@nordi
  c-accessibility-community-group.github.io
-DTSTAMP:20261008T000000Z
-LAST-MODIFIED:20261008T000000Z
-SEQUENCE:1
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270116
 SUMMARY:Abilities International Accessibility Conference Los Angeles 2027
 DESCRIPTION:A professional conference about complex rehabilitation technolo
  gy\, assistive technology and adaptive living\, co-located with Abilities
   Expo.\nAttendance: In person\nOrganizer: Abilities Expo
-LOCATION:Long Beach\, California\, United States
+LOCATION:Long Beach Convention Center\, Long Beach\, California\, United St
+ ates
 URL:https://www.abilitiesconference.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -144,6 +145,40 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:atap-at3-leadership-symposium-2027@nordic-accessibility-community-group
+ .github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:ATAP and AT3 Leadership Symposium 2027
+DESCRIPTION:A symposium for US Assistive Technology Act programme directors
+  and staff to exchange practices and discuss programme delivery.\nAttendan
+ ce: In person\nOrganizer: ATAP and AT3 Center
+LOCATION:Capital Hilton\, Washington\, DC\, United States
+URL:https://at3center.net/zh/leadership-symposium-events/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-assistive-technology-hackathon-2027@nordic-accessibility-co
+ mmunity-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270306T163000Z
+DTEND:20270308T010000Z
+SUMMARY:Open Source Assistive Technology Hackathon 2027
+DESCRIPTION:A two-day hackathon for contributors to open source assistive t
+ echnology projects.\nAttendance: In person\nOrganizer: GitHub
+LOCATION:Braille Institute Anaheim\, Anaheim\, California\, United States
+URL:https://events.humanitix.com/open-source-assistive-technology-hackathon
+ -2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:csun-assistive-technology-conference-2027@nordic-accessibility-communit
  y-group.github.io
 DTSTAMP:20260912T000000Z
@@ -161,19 +196,86 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:assistive-technology-conference-of-new-england-2027@nordic-accessibilit
+ y-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Assistive Technology Conference of New England 2027
+DESCRIPTION:Workshops and exhibits on assistive technologies for people wit
+ h disabilities\, including augmentative and alternative communication.\nAt
+ tendance: In person\nOrganizer: TechACCESS of Rhode Island
+LOCATION:Crowne Plaza Hotel\, Warwick\, Rhode Island\, United States
+URL:https://www.techaccess-ri.org/assistive-technology-conference-of-new-en
+ gland/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:resna-at-abilities-international-2027@nordic-accessibility-community-gr
  oup.github.io
-DTSTAMP:20260912T000000Z
-LAST-MODIFIED:20260912T000000Z
-SEQUENCE:0
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270501
 SUMMARY:RESNA 2027 at Abilities International
 DESCRIPTION:A conference about assistive technology\, mobility\, rehabilita
  tion engineering\, research and clinical practice.\nAttendance: In person\
  nOrganizer: RESNA and Abilities International
-LOCATION:New Jersey Convention Center\, Edison\, New Jersey\, United States
+LOCATION:Sheraton Edison\, Edison\, New Jersey\, United States
 URL:https://www.resna.org/Events/RESNA-2027-Conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:john-slatin-accessu-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:John Slatin AccessU 2027
+DESCRIPTION:Hands-on training in accessible digital design\, with pre-confe
+ rence workshops on 11 May. Knowbility plans to stream selected sessions li
+ ve.\nAttendance: Hybrid\nOrganizer: Knowbility
+LOCATION:St. Edward’s University\, Austin\, Texas\, United States and onl
+ ine
+URL:https://knowbility.org/programs/john-slatin-accessu-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m-enabling-summit-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270930
+SUMMARY:M-Enabling Summit 2027
+DESCRIPTION:An annual conference and showcase on digital accessibility\, in
+ clusive technology and policy.\nAttendance: In person\nOrganizer: G3ict
+LOCATION:Hilton Baltimore Inner Harbor\, Baltimore\, Maryland\, United Stat
+ es
+URL:https://www.m-enabling.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:closing-the-gap-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271028
+SUMMARY:Closing The Gap 2027
+DESCRIPTION:An annual conference on assistive technology in special educati
+ on\, rehabilitation and daily life.\nAttendance: In person\nOrganizer: Clo
+ sing The Gap
+LOCATION:Mystic Lake Center\, Prior Lake\, Minnesota\, United States
+URL:https://www.closingthegap.com/conference/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

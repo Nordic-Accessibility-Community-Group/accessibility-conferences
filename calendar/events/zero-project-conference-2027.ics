@@ -11,17 +11,17 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:zero-project-conference-2027@nordic-accessibility-community-group.githu
  b.io
-DTSTAMP:20260912T000000Z
-LAST-MODIFIED:20260912T000000Z
-SEQUENCE:0
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270213
 SUMMARY:Zero Project Conference 2027
 DESCRIPTION:A global disability inclusion conference focused on independent
-  living\, political participation and assistive technology.\nAttendance: I
- n person\nOrganizer: Zero Project
-LOCATION:United Nations Office at Vienna\, Austria
-URL:https://zeroproject.org/conferences/zero-project-conferences
+  living\, political participation and assistive technology.\nAttendance: H
+ ybrid\nOrganizer: Zero Project
+LOCATION:United Nations Office at Vienna\, Austria and online
+URL:https://zerocon27.zeroproject.org/components/74699/info
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
