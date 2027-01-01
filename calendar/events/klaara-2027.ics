@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nordic Accessibility Community Group//Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Accessibility conferences and events
+X-WR-CALDESC:Accessibility\, assistive technology\, universal design and in
+ clusive design events worth tracking.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:klaara-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:KLAARA 2027
+DESCRIPTION:An international conference on easy language\, accessible commu
+ nication and research into how people understand information.\nAttendance:
+  In person\nOrganizer: University of Hildesheim and PFH Private University
+  of Applied Sciences Göttingen
+LOCATION:Bühler Campus\, University of Hildesheim\, Hildesheim\, Germany
+URL:https://klaara.info/de/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

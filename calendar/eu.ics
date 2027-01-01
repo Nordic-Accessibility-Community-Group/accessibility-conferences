@@ -1662,19 +1662,52 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:accessibility-club-meetup-16-2027@nordic-accessibility-community-group.
+ github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270127T173000Z
+DTEND:20270127T200000Z
+SUMMARY:Accessibility Club Meetup #16
+DESCRIPTION:A community meetup for web workers and designers to share exper
+ iences with digital accessibility and assistive technology.\nAttendance: I
+ n person\nOrganizer: Accessibility Club
+LOCATION:slashwhy\, Hamburg\, Germany
+URL:https://accessibility.club/event/accessibility-club-meetup-16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:zero-project-conference-2027@nordic-accessibility-community-group.githu
  b.io
-DTSTAMP:20260912T000000Z
-LAST-MODIFIED:20260912T000000Z
-SEQUENCE:0
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270213
 SUMMARY:Zero Project Conference 2027
 DESCRIPTION:A global disability inclusion conference focused on independent
-  living\, political participation and assistive technology.\nAttendance: I
- n person\nOrganizer: Zero Project
-LOCATION:United Nations Office at Vienna\, Austria
-URL:https://zeroproject.org/conferences/zero-project-conferences
+  living\, political participation and assistive technology.\nAttendance: H
+ ybrid\nOrganizer: Zero Project
+LOCATION:United Nations Office at Vienna\, Austria and online
+URL:https://zerocon27.zeroproject.org/components/74699/info
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:axes4-day-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270408T070000Z
+DTEND:20270408T153000Z
+SUMMARY:axes4 Day 2027
+DESCRIPTION:A conference on document accessibility\, including accessible P
+ DFs\, Word documents\, presentations and the use of AI in document workflo
+ ws.\nAttendance: Hybrid\nOrganizer: axes4
+LOCATION:Umweltforum Berlin\, Berlin\, Germany and online
+URL:https://www.axes4.com/en/resources-community/axes4-day/axes4-Day-27
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1711,6 +1744,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:klaara-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:KLAARA 2027
+DESCRIPTION:An international conference on easy language\, accessible commu
+ nication and research into how people understand information.\nAttendance:
+  In person\nOrganizer: University of Hildesheim and PFH Private University
+  of Applied Sciences Göttingen
+LOCATION:Bühler Campus\, University of Hildesheim\, Hildesheim\, Germany
+URL:https://klaara.info/de/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eacd-2027@nordic-accessibility-community-group.github.io
 DTSTAMP:20260912T000000Z
 LAST-MODIFIED:20260912T000000Z
@@ -1723,6 +1773,22 @@ DESCRIPTION:A European disability conference covering accessibility\, inclu
  rganizer: European Academy of Childhood Disability
 LOCATION:Megaron Athens Concert Hall\, Athens\, Greece
 URL:https://eacd2027.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ikt-forum-2027@nordic-accessibility-community-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270701
+SUMMARY:IKT-Forum 2027
+DESCRIPTION:A conference on assistive technology\, accessible websites and
+  PDFs\, augmentative communication and inclusive education.\nAttendance: I
+ n person\nOrganizer: IKT-Forum
+LOCATION:Johannes Kepler University\, Linz\, Austria
+URL:https://www.iktforum.at/startseite
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1740,6 +1806,23 @@ DESCRIPTION:A European assistive technology conference connecting people\,
   Technology in Europe
 LOCATION:Thomas More University of Applied Sciences\, Mechelen\, Belgium
 URL:https://aaate2027.eu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dagstuhl-accessible-human-ai-interaction-2027@nordic-accessibility-comm
+ unity-group.github.io
+DTSTAMP:20270101T000000Z
+LAST-MODIFIED:20270101T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271204
+SUMMARY:Dagstuhl Seminar on Accessible Human-AI Interaction
+DESCRIPTION:An invitation-only research seminar on accessible AI systems an
+ d the participation of disabled people in their design and evaluation.\nAt
+ tendance: In person\nOrganizer: Schloss Dagstuhl
+LOCATION:Schloss Dagstuhl\, Wadern\, Germany
+URL:https://www.dagstuhl.de/seminars/seminar-calendar/seminar-details/27481
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
